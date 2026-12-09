@@ -1,6 +1,8 @@
 # 🛡️ Web Security Toolkit
 
-A combined **SQL Injection Detector** + **Password Strength Checker** built using:
+A combined **SQL Injection Detector** + **Password Strength Checker**
+
+## 💻 Tech Stack
 
 - ⚡ **FastAPI** (backend) -- server linkage
 - 🖥️ **PyQt5** (GUI frontend)
